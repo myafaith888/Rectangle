@@ -1,0 +1,62 @@
+// Name: Mya Davis
+// Course: CIS261
+// Professor: Ashley Molina
+// Date: November 28, 2025
+// Lab Title: Rectangle Project
+
+using System;
+
+class Rectangle
+{
+    // Properties
+    public double Height { get; set; }
+    public double Width { get; set; }
+
+    // Constructor
+    public Rectangle(double height, double width)
+    {
+        Height = height;
+        Width = width;
+    }
+
+    // Method to calculate perimeter
+    public double GetPerimeter()
+    {
+        return (2 * Height) + (2 * Width);
+    }
+
+    // Method to calculate area
+    public double GetArea()
+    {
+        return Height * Width;
+    }
+
+    // Method to print rectangle information
+    public void PrintRectangle()
+    {
+        Console.WriteLine("\nRectangle Data:");
+        Console.WriteLine("Height: " + Height);
+        Console.WriteLine("Width: " + Width);
+        Console.WriteLine("Perimeter: " + GetPerimeter());
+        Console.WriteLine("Area: " + GetArea());
+    }
+}
+
+class Program
+{
+    static void Main(string[] args)
+    {
+        Console.Write("Enter height: ");
+        double height = Convert.ToDouble(Console.ReadLine());
+
+        Console.Write("Enter width: ");
+        double width = Convert.ToDouble(Console.ReadLine());
+
+        Rectangle rect = new Rectangle(height, width);
+
+        rect.PrintRectangle();
+
+        Console.WriteLine("\nPress any key to exit...");
+        Console.ReadKey();
+    }
+}
